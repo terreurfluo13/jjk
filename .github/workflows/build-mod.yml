@@ -24,3 +24,4 @@ jobs:
         with:
           name: CursedFloorsMod-jar
           path: CursedFloorsMod/build/libs/*.jar
+ 
